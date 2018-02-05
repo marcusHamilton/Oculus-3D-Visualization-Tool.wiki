@@ -148,49 +148,49 @@ colours
 
         - For categorical and nominal data: The shape of a point
 
-    - Beyond the axes directly referred to in the original data, the system shall support
+  - Beyond the axes directly referred to in the original data, the system shall support
 the (widely used) technique “Principal Components Analysis” (PCA) on the data
 to identify “Principal Components” that represent linear combinations of axes
 (e.g., 0.1*age+0.2*income) of particular significance in explaining the variance in
 the dataset.
 
-      - The user shall be able to request that a PCA be conducted on a user-selected
+    - The user shall be able to request that a PCA be conducted on a user-selected
 subset of numeric (integer- or real-valued) fields within the data.
 
-      - Any data points missing data on any such selected field shall be omitted
+    - Any data points missing data on any such selected field shall be omitted
 from the analysis and subsequent display (i.e., the only points considered
 in the PCA and shown once it is used for an axis or to set colour or
 size/shape are points that include values for all of the specified axes).  We
 refer to data points that include all such fields as “qualifying” data points.
 
-      - Performing PCA in this fashion will determine the principal components
+    - Performing PCA in this fashion will determine the principal components
 associated with the qualifying data points.  (e.g., 0.1*age+0.2*income
 -0.6*income + 5.0*weightInKg)
 
-      - Once the principal components are determined, each qualifying data point
+    - Once the principal components are determined, each qualifying data point
 can then be associated with having a certain value for each of the
 principal components.
 
-      - Once a PCA has been performed, for any axis, colour or marker, the user can
+    - Once a PCA has been performed, for any axis, colour or marker, the user can
 select “Principal component i (where i is an integer ≥ 1)“ to use the value of
 the principal component for that axis, colour or marker (just as if it were one of
 the axes directly provided in the data).
 
-    - The user shall be able to save away the visualization to a user-named file on
+  - The user shall be able to save away the visualization to a user-named file on
 their local component.  This file will indicate
 
-      - Which data set was loaded
+    - Which data set was loaded
 
-      - Which axes were shown
+    - Which axes were shown
 
-      - Any labeling of points (by colour and text label)
+    - Any labeling of points (by colour and text label)
 
-      - Any hiding of points
+    - Any hiding of points
 
-      - The subset of axes used for any principal components analysis (if any)
+    - The subset of axes used for any principal components analysis (if any)
 
-      - Currently selected points
+    - Currently selected points
 
-    - The user shall be able to load an existing visualization
+  - The user shall be able to load an existing visualization
 
-      - This will load in the dataset and perform appropriate labeling, etc.
+    - This will load in the dataset and perform appropriate labeling, etc.
