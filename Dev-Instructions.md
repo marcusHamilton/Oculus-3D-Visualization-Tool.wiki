@@ -1,6 +1,6 @@
 ## Getting Started
 
-These instructions will show you how to get the web service up and running on your own local server using node.js.
+These instructions will show you how to get the web service up and running on your own local server using node.js. **(This will need updating after merging with the firebase hosting/authentication stuff).**
 
 ### Prerequisites
 
