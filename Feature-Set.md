@@ -7,9 +7,9 @@ separated variable (.csv) format. The following features are supported:
 
 -  Prior to loading, the program shall provide the user two means of
 specifying files to be loaded
-  - **Via a local file.** For this case, the program shall allow the user to browse on
+   - **Via a local file.** For this case, the program shall allow the user to browse on
 their computer for the dataset to select the file to be loaded
-  - **From a URL.** The user shall be able to specify a file as a URL.
+   - **From a URL.** The user shall be able to specify a file as a URL.
 
 - Sharing the space:
 
