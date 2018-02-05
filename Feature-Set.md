@@ -3,9 +3,8 @@
 -  This interface permits the user to load in a set of tabular data, as specified in comma
 separated variable (.csv) format. The following features are supported:
 
--  Load a file:
-
-  -  Prior to loading, the program shall provide the user two means of
+- Load a file:
+  - Prior to loading, the program shall provide the user two means of
 specifying files to be loaded
      - **Via a local file.** For this case, the program shall allow the user to browse on
 their computer for the dataset to select the file to be loaded
