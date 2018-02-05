@@ -92,19 +92,19 @@ a text label
 
   - Hide the point: Request that this point be hidden
 
-  - Presence awareness: When different users are present in the visualization, a
+- Presence awareness: When different users are present in the visualization, a
 given user’s view shall incorporate some indication of the location and (ideally)
 viewing angle of all other users within the view.  This awareness might, for
 example, associate the user with a distinctly coloured stick figure, a depiction of
 an eyeball or a (fuzzy) ball with an arrow indicating orientation of viewing.
 
-    - The system shall provide a means of indicating the identity of each user. Two
+  - The system shall provide a means of indicating the identity of each user. Two
 possible options are as follows:
 
-      - The users should be coloured, with a legend provided (e.g., on the floor or
+    - The users should be coloured, with a legend provided (e.g., on the floor or
 wall of the space)
 
-      - A legend provided or clicking on or hovering over a given user’s
+    - A legend provided or clicking on or hovering over a given user’s
 visualization can lead to the information on that user being shown
 
     - As that user moves around the space, their representation in the space shall
