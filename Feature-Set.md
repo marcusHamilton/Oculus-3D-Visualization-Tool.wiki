@@ -1,20 +1,20 @@
 **Outside of WebVR**
 
-This interface permits the user to load in a set of tabular data, as specified in comma
+-  This interface permits the user to load in a set of tabular data, as specified in comma
 separated variable (.csv) format. The following features are supported:
 
-Load a file:
+-  Load a file:
 
-Prior to loading, the program shall provide the user two means of
+-  Prior to loading, the program shall provide the user two means of
 specifying files to be loaded
-- **Via a local file.** For this case, the program shall allow the user to browse on
+  - **Via a local file.** For this case, the program shall allow the user to browse on
 their computer for the dataset to select the file to be loaded
-- **From a URL.** The user shall be able to specify a file as a URL.
+  - **From a URL.** The user shall be able to specify a file as a URL.
 
-Sharing the space:
+- Sharing the space:
 
 ​
-The system shall support use of the Google Drive API to
+  - The system shall support use of the Google Drive API to
 permit the creator of a given visualization space to share that visualization with
 other users with authorized google accounts invited to this space.
 This interaction is standard for the Google Real Time API and Google Drive
