@@ -12,9 +12,7 @@ their computer for the dataset to select the file to be loaded
    - **From a URL.** The user shall be able to specify a file as a URL.
 
 - Sharing the space:
-
-​
-  - The system shall support use of the Google Drive API to
+   - The system shall support use of the Google Drive API to
 permit the creator of a given visualization space to share that visualization with
 other users with authorized google accounts invited to this space.
 This interaction is standard for the Google Real Time API and Google Drive
