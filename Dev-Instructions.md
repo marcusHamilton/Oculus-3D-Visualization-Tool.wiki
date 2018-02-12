@@ -52,7 +52,7 @@ These instructions will show you how to get the web service up and running on yo
 - Assuming the **prerequisites** have been set up, you should be able to local host the project with firebase by running the following in the root directory of the project:
 
    ```
-   firebase serve --only functions,hosting
+   sudo firebase serve --only functions,hosting
    ```
 
 - Once this is done you may navigate to http://localhost:5000/ in your browser.
