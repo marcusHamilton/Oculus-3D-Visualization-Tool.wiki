@@ -1,17 +1,17 @@
-### H3 Create World:
+### Create World:
 POST -> `/uploadWorld`
 Make sure to set the `Content-Type` header as `application/json`
 Returns: unique id for the world
 
-Get World:
+### Get World:
 GET -> `/worlds/:id`
 Returns: World as JSON
 
-Delete World:
+### Delete World:
 DELETE -> `/worlds/:id`
 Returns: Redirects to homepage for now
 
-Update World:
+###Update World:
 PUT -> `/worlds/:id`
 Make sure to set the `Content-Type` header as `application/json`
 Returns: Success message and worldId as JSON
