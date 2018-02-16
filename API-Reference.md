@@ -1,5 +1,5 @@
 Create World:
-POST -> `/worlds/:id`
+POST -> `/uploadWorld`
 Make sure to set the `Content-Type` header as `application/json`
 
 Get World:
@@ -9,5 +9,6 @@ Delete World:
 DELETE -> `/worlds/:id`
 
 Update World:
-...in progress...
+PUT -> `/worlds/:id`
+Make sure to set the `Content-Type` header as `application/json`
 
