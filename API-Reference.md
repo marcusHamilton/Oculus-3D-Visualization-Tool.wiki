@@ -1,4 +1,4 @@
-Create World:
+###h3 Create World:
 POST -> `/uploadWorld`
 Make sure to set the `Content-Type` header as `application/json`
 Returns: unique id for the world
