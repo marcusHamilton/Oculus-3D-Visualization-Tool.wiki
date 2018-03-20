@@ -1,18 +1,27 @@
 # Where we are now:
 
-##### As of Feb 5, 2018 (Deliverable 1)
+##### As of Mar 18, 2018 (Deliverable 4)
 
-- Highest priority features prototyped and implemented with basic functionality.
-  - CSV files can be loaded from local storage or URL (Up to browser local-storage limit. This limitation will be aleviated after the integration of the google/firebase cloud hosting for deliverable 2).
-  - Data plot axes can be assigned to any column of the supplied CSV before starting the visualization (Will also be able to do this after the scene is initialized in future versions).
-  - 3D visualization is viewable with, or without VR. The plot dimensions are scaleable via global variables for now.
-  - The plot is backed by a grid aligned to the XYZ axes from the origin. Grid lines are currently naively drawn for every increment of 1 integer in the dataset. Obviously this causes a readability/performance issue for datasets with large values (>100). Future versions will automatically scale grid line increments.
-  - Basic VR controls are implemented.
-  - Basic VR UI elements are prototyped and demonstrated near the origin in the main scene.
+- VR Functionality
+  - Loading a world from the dashboard starts a Three.js scene and prompts the user to 'Enter VR'.
+  - Clicking 'Enter VR' switches the view in the Oculus HMD (Head Mounted Display) from the Oculus home screen, to our virtual world.
+  - The user is presented with a 3d point field representation of the dataset with point position X, Y, and Z components proportional to the magnitude of the the 3 columns initially selected upon creation in the dashboard for each row.
+  - The user can move freely within their configured 'Guardian' boundaries, but controls to fly or teleport around the world space are not yet implemented.
+  - Primary point selection tools are implemented:
+   - Individual points can be selected by pointing at them with the Right-hand Oculus controller and pressing 'A'.
+    - The point about to be selected is indicated when its sprite enlarges 50%
+   - Controls:
+    - Touch 'A' : display a purple raycaster line for more precise selection
+    - Press 'A' : Select/Deselect points
+    - Press 'A' + 'X' : Select/deselect ALL points
+    - Press 'thumbstick' : invert selection
 
-- Plans for deliverable 2 (Feb 18, 2018)
-  - Merge Firebase integration (already implemented in the firebase-hosting branch).
-  - Selectable datapoints and color/symbol assignment.
-  - Improvements to data visualization for readability and performance.
-  - VR collaboration?
-  - More to come...
+##### Plans for Deliverable 5 (Apr 5, 2018)
+
+- VR Functionality
+ - Ability to switch which columns of the dataset are assigned to the X, Y, Z axes from within VR.
+ - Movement controls; Flying, and teleport.
+ - Hide/unhide selected points
+ - Lasso group selection tool
+ - Statistical analysis tools for selected points usable in VR.
+ - Improve axis indicator lines
