@@ -25,3 +25,7 @@
   - Lasso group selection tool
   - Statistical analysis tools for selected points usable in VR.
   - Improve axis indicator lines
+  - Controls to rotate the entire space
+  - Point labeling (Color and text label)
+  - Point Marking (Size and Shape)
+  - Principal Components Analysis
