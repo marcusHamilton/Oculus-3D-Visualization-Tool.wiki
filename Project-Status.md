@@ -8,13 +8,13 @@
   - The user is presented with a 3d point field representation of the dataset with point position X, Y, and Z components proportional to the magnitude of the the 3 columns initially selected upon creation in the dashboard for each row.
   - The user can move freely within their configured 'Guardian' boundaries, but controls to fly or teleport around the world space are not yet implemented.
   - Primary point selection tools are implemented:
-   - Individual points can be selected by pointing at them with the Right-hand Oculus controller and pressing 'A'.
+    - Individual points can be selected by pointing at them with the Right-hand Oculus controller and pressing 'A'.
     - The point about to be selected is indicated when its sprite enlarges 50%
-   - Controls:
-    - Touch 'A' : display a purple raycaster line for more precise selection
-    - Press 'A' : Select/Deselect points
-    - Press 'A' + 'X' : Select/deselect ALL points
-    - Press 'thumbstick' : invert selection
+    - Controls:
+      - Touch 'A' : display a purple raycaster line for more precise selection
+      - Press 'A' : Select/Deselect points
+      - Press 'A' + 'X' : Select/deselect ALL points
+      - Press 'thumbstick' : invert selection
 
 ##### Plans for Deliverable 5 (Apr 5, 2018)
 
