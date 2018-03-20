@@ -28,4 +28,3 @@
   - Controls to rotate the entire space
   - Point labeling (Color and text label)
   - Point Marking (Size and Shape)
-  - Principal Components Analysis
