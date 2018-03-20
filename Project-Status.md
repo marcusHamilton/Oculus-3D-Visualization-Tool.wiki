@@ -19,9 +19,9 @@
 ##### Plans for Deliverable 5 (Apr 5, 2018)
 
 - VR Functionality
- - Ability to switch which columns of the dataset are assigned to the X, Y, Z axes from within VR.
- - Movement controls; Flying, and teleport.
- - Hide/unhide selected points
- - Lasso group selection tool
- - Statistical analysis tools for selected points usable in VR.
- - Improve axis indicator lines
+  - Ability to switch which columns of the dataset are assigned to the X, Y, Z axes from within VR.
+  - Movement controls; Flying, and teleport.
+  - Hide/unhide selected points
+  - Lasso group selection tool
+  - Statistical analysis tools for selected points usable in VR.
+  - Improve axis indicator lines
