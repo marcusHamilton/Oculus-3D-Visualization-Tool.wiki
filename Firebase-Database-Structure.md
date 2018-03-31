@@ -37,9 +37,8 @@
       "owner": {
         "user_id": true
       },
-      "collaborations": {
-        "collaboration1_id": true,
-        "collaboration2_id": true
+      "collaboration": {
+        "collaboration1_id": true
       },
       "geometries": {},
       "materials": {},
