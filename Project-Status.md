@@ -35,17 +35,10 @@
       - Press 'Right Grip' : hide/un-hide the Statistics/Tools-GUI.
   - Statistics Tools
     - Pressing the 'SelectionStats' button on the Tools-GUI updates the statistics readout to reflect the currently selected points, displaying the mean, median, mode, sum, variance, and standard deviation.
-
-
-##### Plans for Deliverable 5 (Apr 5, 2018)
-
-- VR Functionality
-  - Ability to switch which columns of the dataset are assigned to the X, Y, Z axes from within VR.
-  - Movement controls; Flying, and teleport.
-  - Hide/unhide selected points
-  - Lasso group selection tool
-  - Statistical analysis tools for selected points usable in VR.
-  - Improve axis indicator lines
-  - Controls to rotate the entire space
-  - Point labeling (Color and text label)
-  - Point Marking (Size and Shape)
+  - Other Tools-GUI functions:
+    - Point-size slider : Adjusts the scaling of individual point sprites.
+    - Data visualization scale slider : Adjusts the scaling of the entire dataset representation.
+- Collaboration
+  - Up to 10 users can be present in a world concurrently.
+  - Their position is represented by a floating sphere of a random color when they enter the VR space.
+  - The currently selected points and displayed axes are shared with all other collaborators in the world upon pressing the 'PushToDB' button on the Tools-GUI.
