@@ -17,7 +17,7 @@
 * **Owen Smallwood** - *Lead Tester/Dev*
 * **Hongyi Xue** - *Risk Officer*
 * **Davidson Eklund** - *Developer/Triage*
-* **Nicholas Seaboyer** - *Tester/Triage*
+* **Nicholas Seaboyer** - *Tester/Developer/Triage*
 * **Wynston Ramsay** - *Developer/Triage*
 * **Fahd Hussain** - *Developer*  
 * **Justin Neumeyer** - *Tester*   
