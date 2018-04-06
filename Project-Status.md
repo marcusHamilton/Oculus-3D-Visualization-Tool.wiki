@@ -1,6 +1,13 @@
 # Where we are now:
 
-##### As of Mar 18, 2018 (Deliverable 4)
+##### As of Apr 6, 2018 (Deliverable 5)
+
+- Website Functionality (before entering VR)
+  - The user gains access to the dashboard screen by logging in with a Google account at the top right of the screen before clicking the dashboard button in the center of the screen.
+  - If the user account has been granted access to any existing worlds on the firebase server, they will appear here.
+  - The user can also create their own world by clicking 'New' at the right of the screen and providing a .CSV file upload, or URL to a .CSV file hosted remotely.
+
+...To be continued...
 
 - VR Functionality
   - Loading a world from the dashboard starts a Three.js scene and prompts the user to 'Enter VR'.
