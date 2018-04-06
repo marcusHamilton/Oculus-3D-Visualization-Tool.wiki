@@ -1,3 +1,5 @@
+The following is a summarized list of the feature set as specified in the assignment spec document. Most of these features have been implemented, but some of the lower priority ones did not make it in to ID5.
+
 **Outside of WebVR**
 
 -  This interface permits the user to load in a set of tabular data, as specified in comma
