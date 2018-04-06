@@ -31,6 +31,4 @@ None as of yet.
 
 ## Acknowledgments
 
-* Hat tip to anyone who's code was used
-* Inspiration
-* etc
+* Thanks Dorian Thiessen for sharing his CCM-VR repository and Time-series visualizer code, and taking time to share his experience with three.js in the lab.
